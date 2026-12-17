@@ -1,0 +1,27 @@
+# ── 개인정보가 들어 있는 입력·결과 (GitHub에 올리지 않음) ──
+신청서/
+output/
+참가자명단*.xlsx
+수료증_*.docx
+수료증_*.pdf
+수료증_전체.pdf
+요약.md
+
+# 엑셀·PDF는 기본적으로 제외 (템플릿 폴더만 예외)
+*.xlsx
+*.xls
+*.pdf
+!templates/
+!templates/**
+
+# 다운로드 폴더로 연결된 정션 (올리면 다운로드 폴더 전체가 올라감)
+sample_downloads
+
+# Office 임시 파일, 실행 기록
+~$*
+rename_log_*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
